@@ -1,0 +1,57 @@
+{
+  "name": "cfpc-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "seed:db": "node scripts/seed.js",
+    "dev:api": "node server.js",
+    "dev:web": "vite",
+    "start:api": "npm run seed:db && node server.js",
+    "dev:full": "npm run seed:db && concurrently \"npm run dev:api\" \"npm run dev:web -- --host 0.0.0.0\"",
+    "dev:full:noseed": "concurrently \"npm run dev:api\" \"npm run dev:web -- --host 0.0.0.0\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jiti": "latest",
+    "jsonwebtoken": "^9.0.2",
+    "less": "latest",
+    "lightningcss": "latest",
+    "lucide-react": "^0.454.0",
+    "multer": "^1.4.5-lts.1",
+    "next": "16.0.0",
+    "pg": "^8.16.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sass": "latest",
+    "sass-embedded": "latest",
+    "shadcn": "3.5.0",
+    "stylus": "latest",
+    "sugarss": "latest",
+    "tailwind-merge": "^2.5.5",
+    "tailwindcss-animate": "^1.0.7",
+    "terser": "latest",
+    "tsx": "latest",
+    "yaml": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^8.2.2",
+    "postcss": "^8.5",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5",
+    "vite": "^6.0.5"
+  }
+}
+

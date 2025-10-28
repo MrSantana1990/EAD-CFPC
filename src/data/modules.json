@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Módulo 1 – Fundamentos do Ensino Cristão Infantil",
+    "release": "Mar/2026",
+    "completed": true,
+    "youtubeId": "dQw4w9WgXcQ",
+    "apostilaUrl": "https://example.com/cfpc-mod1-apostila.pdf",
+    "slidesUrl": "https://example.com/cfpc-mod1-slides.pdf",
+    "quizUrl": "https://forms.gle/exemplo-mod1"
+  },
+  {
+    "id": 2,
+    "title": "Módulo 2 – Didática, Planejamento e Avaliação",
+    "release": "Abr/2026",
+    "completed": false,
+    "youtubeId": "ysz5S6PUM-U",
+    "apostilaUrl": "https://example.com/cfpc-mod2-apostila.pdf",
+    "slidesUrl": "https://example.com/cfpc-mod2-slides.pdf",
+    "quizUrl": ""
+  },
+  {
+    "id": 3,
+    "title": "Módulo 3 – Pedagogia e Discipulado Infantil",
+    "release": "Mai/2026",
+    "completed": false,
+    "youtubeId": "aqz-KE-bpKQ",
+    "apostilaUrl": "https://example.com/cfpc-mod3-apostila.pdf",
+    "slidesUrl": "https://example.com/cfpc-mod3-slides.pdf",
+    "quizUrl": ""
+  }
+]

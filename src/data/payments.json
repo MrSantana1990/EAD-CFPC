@@ -1,0 +1,353 @@
+{
+  "consolidado": [
+    {
+      "alunoId": "u3",
+      "aluno": "Maria Santos",
+      "turma": "2026",
+      "total": 3000,
+      "pago": 500,
+      "aberto": 2500,
+      "inadimplente": true,
+      "ultimoPagamentoEm": "2025-03-09"
+    },
+    {
+      "alunoId": "u4",
+      "aluno": "Pedro Costa",
+      "turma": "2026",
+      "total": 3000,
+      "pago": 750,
+      "aberto": 2250,
+      "inadimplente": false,
+      "ultimoPagamentoEm": "2025-03-10"
+    },
+    {
+      "alunoId": "u5",
+      "aluno": "Ana Oliveira",
+      "turma": "2025",
+      "total": 3000,
+      "pago": 2250,
+      "aberto": 750,
+      "inadimplente": true,
+      "ultimoPagamentoEm": "2024-10-10"
+    },
+    {
+      "alunoId": "u6",
+      "aluno": "Carlos Mendes",
+      "turma": "2026",
+      "total": 3000,
+      "pago": 1000,
+      "aberto": 2000,
+      "inadimplente": false,
+      "ultimoPagamentoEm": "2025-03-15"
+    },
+    {
+      "alunoId": "u7",
+      "aluno": "Juliana Lima",
+      "turma": "2026",
+      "total": 3000,
+      "pago": 250,
+      "aberto": 2750,
+      "inadimplente": false,
+      "ultimoPagamentoEm": "2025-03-05"
+    },
+    {
+      "alunoId": "u9",
+      "aluno": "Roberto Alves",
+      "turma": "2025",
+      "total": 3000,
+      "pago": 3000,
+      "aberto": 0,
+      "inadimplente": false,
+      "ultimoPagamentoEm": "2024-12-10"
+    },
+    {
+      "alunoId": "u10",
+      "aluno": "Beatriz Souza",
+      "turma": "2026",
+      "total": 3000,
+      "pago": 0,
+      "aberto": 3000,
+      "inadimplente": false,
+      "ultimoPagamentoEm": null
+    }
+  ],
+  "faturas": [
+    {
+      "id": "1",
+      "alunoId": "u3",
+      "aluno": "Maria Santos",
+      "turma": "2026",
+      "parcela": "1/12",
+      "valor": 250,
+      "vencimento": "2025-03-10",
+      "pagamentoEm": "2025-03-09",
+      "status": "Pago",
+      "metodo": "PIX",
+      "comprovantes": []
+    },
+    {
+      "id": "2",
+      "alunoId": "u3",
+      "aluno": "Maria Santos",
+      "turma": "2026",
+      "parcela": "2/12",
+      "valor": 250,
+      "vencimento": "2025-04-10",
+      "pagamentoEm": "2025-03-20",
+      "status": "Pago",
+      "metodo": "Boleto",
+      "comprovantes": []
+    },
+    {
+      "id": "3",
+      "alunoId": "u3",
+      "aluno": "Maria Santos",
+      "turma": "2026",
+      "parcela": "3/12",
+      "valor": 250,
+      "vencimento": "2024-12-10",
+      "pagamentoEm": null,
+      "status": "Atrasado",
+      "metodo": null,
+      "comprovantes": [
+        {
+          "id": "rc1",
+          "enviadoEm": "2025-01-15T10:30:00Z",
+          "arquivoNome": "comprovante_pix_maria.pdf",
+          "arquivoUrl": "blob://local/comprovante_pix_maria.pdf",
+          "status": "Pendente",
+          "obsAluno": "Pagamento realizado via PIX no dia 15/01",
+          "obsAdmin": ""
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "alunoId": "u4",
+      "aluno": "Pedro Costa",
+      "turma": "2026",
+      "parcela": "1/12",
+      "valor": 250,
+      "vencimento": "2025-03-10",
+      "pagamentoEm": "2025-03-10",
+      "status": "Pago",
+      "metodo": "Boleto",
+      "comprovantes": []
+    },
+    {
+      "id": "5",
+      "alunoId": "u4",
+      "aluno": "Pedro Costa",
+      "turma": "2026",
+      "parcela": "2/12",
+      "valor": 250,
+      "vencimento": "2025-04-10",
+      "pagamentoEm": "2025-04-08",
+      "status": "Pago",
+      "metodo": "PIX",
+      "comprovantes": []
+    },
+    {
+      "id": "6",
+      "alunoId": "u4",
+      "aluno": "Pedro Costa",
+      "turma": "2026",
+      "parcela": "3/12",
+      "valor": 250,
+      "vencimento": "2025-05-10",
+      "pagamentoEm": "2025-05-09",
+      "status": "Pago",
+      "metodo": "PIX",
+      "comprovantes": []
+    },
+    {
+      "id": "7",
+      "alunoId": "u4",
+      "aluno": "Pedro Costa",
+      "turma": "2026",
+      "parcela": "4/12",
+      "valor": 250,
+      "vencimento": "2025-06-10",
+      "pagamentoEm": null,
+      "status": "Pendente",
+      "metodo": null,
+      "comprovantes": []
+    },
+    {
+      "id": "8",
+      "alunoId": "u5",
+      "aluno": "Ana Oliveira",
+      "turma": "2025",
+      "parcela": "10/12",
+      "valor": 250,
+      "vencimento": "2024-11-10",
+      "pagamentoEm": null,
+      "status": "Atrasado",
+      "metodo": null,
+      "comprovantes": [
+        {
+          "id": "rc2",
+          "enviadoEm": "2025-02-01T14:20:00Z",
+          "arquivoNome": "boleto_pago_ana.jpg",
+          "arquivoUrl": "blob://local/boleto_pago_ana.jpg",
+          "status": "Aprovado",
+          "obsAluno": "Boleto pago em atraso",
+          "obsAdmin": "Comprovante validado, baixa realizada"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "alunoId": "u5",
+      "aluno": "Ana Oliveira",
+      "turma": "2025",
+      "parcela": "11/12",
+      "valor": 250,
+      "vencimento": "2024-12-10",
+      "pagamentoEm": null,
+      "status": "Atrasado",
+      "metodo": null,
+      "comprovantes": []
+    },
+    {
+      "id": "10",
+      "alunoId": "u5",
+      "aluno": "Ana Oliveira",
+      "turma": "2025",
+      "parcela": "12/12",
+      "valor": 250,
+      "vencimento": "2025-01-10",
+      "pagamentoEm": null,
+      "status": "Pendente",
+      "metodo": null,
+      "comprovantes": []
+    },
+    {
+      "id": "11",
+      "alunoId": "u6",
+      "aluno": "Carlos Mendes",
+      "turma": "2026",
+      "parcela": "1/12",
+      "valor": 250,
+      "vencimento": "2025-03-10",
+      "pagamentoEm": "2025-03-09",
+      "status": "Pago",
+      "metodo": "PIX",
+      "comprovantes": []
+    },
+    {
+      "id": "12",
+      "alunoId": "u6",
+      "aluno": "Carlos Mendes",
+      "turma": "2026",
+      "parcela": "2/12",
+      "valor": 250,
+      "vencimento": "2025-04-10",
+      "pagamentoEm": "2025-04-10",
+      "status": "Pago",
+      "metodo": "Boleto",
+      "comprovantes": []
+    },
+    {
+      "id": "13",
+      "alunoId": "u6",
+      "aluno": "Carlos Mendes",
+      "turma": "2026",
+      "parcela": "3/12",
+      "valor": 250,
+      "vencimento": "2025-05-10",
+      "pagamentoEm": "2025-05-08",
+      "status": "Pago",
+      "metodo": "PIX",
+      "comprovantes": []
+    },
+    {
+      "id": "14",
+      "alunoId": "u6",
+      "aluno": "Carlos Mendes",
+      "turma": "2026",
+      "parcela": "4/12",
+      "valor": 250,
+      "vencimento": "2025-06-10",
+      "pagamentoEm": "2025-06-09",
+      "status": "Pago",
+      "metodo": "PIX",
+      "comprovantes": []
+    },
+    {
+      "id": "15",
+      "alunoId": "u6",
+      "aluno": "Carlos Mendes",
+      "turma": "2026",
+      "parcela": "5/12",
+      "valor": 250,
+      "vencimento": "2025-07-10",
+      "pagamentoEm": null,
+      "status": "Pendente",
+      "metodo": null,
+      "comprovantes": []
+    },
+    {
+      "id": "16",
+      "alunoId": "u7",
+      "aluno": "Juliana Lima",
+      "turma": "2026",
+      "parcela": "1/12",
+      "valor": 250,
+      "vencimento": "2025-03-10",
+      "pagamentoEm": "2025-03-05",
+      "status": "Pago",
+      "metodo": "PIX",
+      "comprovantes": []
+    },
+    {
+      "id": "17",
+      "alunoId": "u7",
+      "aluno": "Juliana Lima",
+      "turma": "2026",
+      "parcela": "2/12",
+      "valor": 250,
+      "vencimento": "2025-04-10",
+      "pagamentoEm": null,
+      "status": "Pendente",
+      "metodo": null,
+      "comprovantes": [
+        {
+          "id": "rc3",
+          "enviadoEm": "2025-04-12T09:15:00Z",
+          "arquivoNome": "pix_juliana_abril.png",
+          "arquivoUrl": "blob://local/pix_juliana_abril.png",
+          "status": "Recusado",
+          "obsAluno": "Comprovante de PIX realizado dia 11/04",
+          "obsAdmin": "Comprovante ilegível, favor reenviar com melhor qualidade"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "alunoId": "u9",
+      "aluno": "Roberto Alves",
+      "turma": "2025",
+      "parcela": "12/12",
+      "valor": 250,
+      "vencimento": "2024-12-10",
+      "pagamentoEm": "2024-12-10",
+      "status": "Pago",
+      "metodo": "PIX",
+      "comprovantes": []
+    },
+    {
+      "id": "19",
+      "alunoId": "u10",
+      "aluno": "Beatriz Souza",
+      "turma": "2026",
+      "parcela": "1/12",
+      "valor": 250,
+      "vencimento": "2025-04-10",
+      "pagamentoEm": null,
+      "status": "Pendente",
+      "metodo": null,
+      "comprovantes": []
+    }
+  ]
+}

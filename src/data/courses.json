@@ -1,0 +1,186 @@
+{
+  "cursoId": "cfpc-2026",
+  "titulo": "CFPC – Formação de Professores de Criança",
+  "turma": "2026",
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Módulo 1 – Fundamentos da Educação Infantil",
+      "releaseAt": "2024-01-01",
+      "status": "Publicado",
+      "avaliacaoUrl": "https://forms.gle/exemplo-mod1",
+      "materiais": [
+        {
+          "id": "mat1",
+          "tipo": "apostila",
+          "titulo": "Apostila M1 - Fundamentos",
+          "url": "https://drive.google.com/file/d/exemplo1"
+        },
+        {
+          "id": "mat2",
+          "tipo": "slides",
+          "titulo": "Slides M1 - Apresentação",
+          "url": "https://drive.google.com/file/d/exemplo2"
+        }
+      ],
+      "aulas": [
+        {
+          "id": "m1a1",
+          "titulo": "Introdução ao Curso CFPC",
+          "tipo": "youtube",
+          "ref": "ysz5S6PUM-U",
+          "duracaoSeg": 600
+        },
+        {
+          "id": "m1a2",
+          "titulo": "Didática Infantil - Parte 1",
+          "tipo": "youtube",
+          "ref": "aqz-KE-bpKQ",
+          "duracaoSeg": 900
+        },
+        {
+          "id": "m1a3",
+          "titulo": "Desenvolvimento Cognitivo da Criança",
+          "tipo": "youtube",
+          "ref": "dQw4w9WgXcQ",
+          "duracaoSeg": 720
+        },
+        {
+          "id": "m1a4",
+          "titulo": "Psicologia do Desenvolvimento",
+          "tipo": "drive",
+          "ref": "https://drive.google.com/file/d/1abc123xyz/view",
+          "duracaoSeg": 0
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Módulo 2 – Planejamento Pedagógico",
+      "releaseAt": "2024-02-01",
+      "status": "Publicado",
+      "avaliacaoUrl": "https://forms.gle/exemplo-mod2",
+      "materiais": [
+        {
+          "id": "mat3",
+          "tipo": "apostila",
+          "titulo": "Apostila M2 - Planejamento",
+          "url": "https://drive.google.com/file/d/exemplo3"
+        },
+        {
+          "id": "mat4",
+          "tipo": "slides",
+          "titulo": "Slides M2 - Plano de Aula",
+          "url": "https://drive.google.com/file/d/exemplo4"
+        }
+      ],
+      "aulas": [
+        {
+          "id": "m2a1",
+          "titulo": "Como Elaborar um Plano de Aula",
+          "tipo": "youtube",
+          "ref": "jNQXAC9IVRw",
+          "duracaoSeg": 840
+        },
+        {
+          "id": "m2a2",
+          "titulo": "Avaliação Formativa e Somativa",
+          "tipo": "youtube",
+          "ref": "9bZkp7q19f0",
+          "duracaoSeg": 960
+        },
+        {
+          "id": "m2a3",
+          "titulo": "Estratégias de Ensino Ativas",
+          "tipo": "manual",
+          "ref": "https://cfpc.org/uploads/estrategias_ensino.mp4",
+          "duracaoSeg": 1200
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Módulo 3 – Práticas em Sala de Aula",
+      "releaseAt": "2024-03-01",
+      "status": "Publicado",
+      "avaliacaoUrl": "https://forms.gle/exemplo-mod3",
+      "materiais": [
+        {
+          "id": "mat5",
+          "tipo": "apostila",
+          "titulo": "Apostila M3 - Práticas Pedagógicas",
+          "url": "https://drive.google.com/file/d/exemplo5"
+        }
+      ],
+      "aulas": [
+        {
+          "id": "m3a1",
+          "titulo": "Gestão de Sala de Aula",
+          "tipo": "youtube",
+          "ref": "L_jWHffIx5E",
+          "duracaoSeg": 780
+        },
+        {
+          "id": "m3a2",
+          "titulo": "Inclusão e Diversidade",
+          "tipo": "youtube",
+          "ref": "kJQP7kiw5Fk",
+          "duracaoSeg": 1020
+        },
+        {
+          "id": "m3a3",
+          "titulo": "Atividades Lúdicas para Educação Infantil",
+          "tipo": "drive",
+          "ref": "https://drive.google.com/file/d/1xyz789abc/view",
+          "duracaoSeg": 0
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Módulo 4 – Alfabetização e Letramento",
+      "releaseAt": "2024-04-01",
+      "status": "Publicado",
+      "avaliacaoUrl": "https://forms.gle/exemplo-mod4",
+      "materiais": [
+        {
+          "id": "mat6",
+          "tipo": "apostila",
+          "titulo": "Apostila M4 - Alfabetização",
+          "url": "https://drive.google.com/file/d/exemplo6"
+        },
+        {
+          "id": "mat7",
+          "tipo": "slides",
+          "titulo": "Slides M4 - Métodos de Alfabetização",
+          "url": "https://drive.google.com/file/d/exemplo7"
+        }
+      ],
+      "aulas": [
+        {
+          "id": "m4a1",
+          "titulo": "Métodos de Alfabetização",
+          "tipo": "youtube",
+          "ref": "OPf0YbXqDm0",
+          "duracaoSeg": 900
+        },
+        {
+          "id": "m4a2",
+          "titulo": "Letramento Digital na Educação Infantil",
+          "tipo": "youtube",
+          "ref": "YQHsXMglC9A",
+          "duracaoSeg": 840
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Módulo 5 – Avaliação e Acompanhamento",
+      "releaseAt": "2026-05-01",
+      "status": "Rascunho",
+      "avaliacaoUrl": "",
+      "materiais": [],
+      "aulas": []
+    }
+  ]
+}
